@@ -13,3 +13,11 @@ Welcome to the bnb2018 wiki!
          *Market--> fetch list of companies and show details like price,quantity etc  
          *News-->fetch published news and display them  
          *LeaderBoard  
+
+
+# Very Imp Note:  
+Always be updated with the main repository.  
+Do you work in your clone.  
+Before creating Pull Request, dont forget to :  
+`git pull --rebase origin <branch>`  
+Always be motivated
